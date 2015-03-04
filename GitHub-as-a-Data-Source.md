@@ -1,4 +1,6 @@
-##GitHub as a Data Source ![Research](https://img.shields.io/badge/BCDevExchange-Research-red.svg)
+![Research](https://img.shields.io/badge/BCDevExchange-Research-red.svg)
+
+##GitHub as a Data Source 
 
 To support the principle of relying on external data, it is proposed that GitHub be used as a source of data for BCDevExchange.org. Some proposed ideas are discussed below. 
 
