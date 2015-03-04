@@ -1,10 +1,23 @@
 ![Research](https://img.shields.io/badge/BCDevExchange-Research-red.svg) 
 
-**Release 1:** A visual identifier will be used to identify the current state for all elements within and supported by the BCDevExchange. This will include Projects and Resources, as well as functionality and pages within the BCDevExchange website. Below are prototype images that may be used to identify the current state of each element, with terminology corresponding to the proposed Project States (listed and described above). 
+**Release 1:** A visual identifier will be used to identify the current state for all elements within and supported by the BCDevExchange. This will include Projects and Resources, as well as functionality and pages within the BCDevExchange website. Below are prototype images that may be used to identify the current state of each element, with terminology corresponding to the proposed [[Project States|project states]]. 
+
+##Labels for Web Pages / Content  
+__Badges__
+
+**Release 1:** BCDevExchange content located within GitHub will be labelled with a similar convention as the above Project States, but utilize the following badge system.
+
+![Research](https://img.shields.io/badge/BCDevExchange-Research-red.svg) https://img.shields.io/badge/BCDevExchange-Research-red.svg
+
+![Discovery](https://img.shields.io/badge/BCDevExchange-Discovery-yellow.svg) https://img.shields.io/badge/BCDevExchange-Discovery-yellow.svg
+
+![Delivery](https://img.shields.io/badge/BCDevExchange-Delivery-brightgreen.svg) https://img.shields.io/badge/BCDevExchange-Delivery-brightgreen.svg
+
+##Labels for Documents
 
 __Letter Icons__
 
-**Release 1:** These icons are intended to be used where space is a concern, such as changes to components within a page or paragraph (in the context of the BCDevExchange lab), record level changes, or included in the header or footer within a document. They should be sized to display at 1cm x 1cm. 
+**Release 1:** These icons are intended to be used where space is a concern. They should be sized to display at 1cm x 1cm. 
      
 ![Research](https://cloud.githubusercontent.com/assets/10409349/6492408/49a68ee8-c268-11e4-902f-b88b29b452af.png) https://cloud.githubusercontent.com/assets/10409349/6492408/49a68ee8-c268-11e4-902f-b88b29b452af.png
 
@@ -14,7 +27,7 @@ __Letter Icons__
 
 __Symbol Icons__
 
-**Release 1:** These icons are intended to be used where space is a concern, such as changes to components within a page or paragraph (in the context of the BCDevExchange lab), record level changes, or included in the header or footer within a document. They should be sized to display at 1cm x 1cm. 
+**Release 1:** 
 These are somewhat more fun version of the Letter Icon, serving the same purpose, but may be better used later in the development of the BCDevExchange, once the concepts around Project state are better socialized. 
      
 ![Research](https://cloud.githubusercontent.com/assets/10409349/6492406/49a3a5a2-c268-11e4-80ef-7a12e746395f.png) https://cloud.githubusercontent.com/assets/10409349/6492406/49a3a5a2-c268-11e4-80ef-7a12e746395f.png
@@ -43,12 +56,5 @@ https://cloud.githubusercontent.com/assets/10409349/6492405/49a300e8-c268-11e4-9
 ![Discovery](https://cloud.githubusercontent.com/assets/10409349/6492402/49954e9e-c268-11e4-83ea-0fc42c368de9.png) https://cloud.githubusercontent.com/assets/10409349/6492402/49954e9e-c268-11e4-83ea-0fc42c368de9.png
 
 ![Delivery](https://cloud.githubusercontent.com/assets/10409349/6492400/49938c80-c268-11e4-848e-ef87d1eda90e.png) https://cloud.githubusercontent.com/assets/10409349/6492400/49938c80-c268-11e4-848e-ef87d1eda90e.png
-  
-__GitHub Badges__
-**Release 1:** BCDevExchange content located within GitHub will be labelled with a similar convention as the above Project States, but utilize the following badge system.
 
-![Research](https://img.shields.io/badge/BCDevExchange-Research-red.svg) https://img.shields.io/badge/BCDevExchange-Research-red.svg
 
-![Discovery](https://img.shields.io/badge/BCDevExchange-Discovery-yellow.svg) https://img.shields.io/badge/BCDevExchange-Discovery-yellow.svg
-
-![Delivery](https://img.shields.io/badge/BCDevExchange-Delivery-brightgreen.svg) https://img.shields.io/badge/BCDevExchange-Delivery-brightgreen.svg
