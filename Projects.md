@@ -4,7 +4,7 @@
 
 For early releases, we are looking at a way to identify GitHub repos identified as projects, via a search on BCDevExchange. Some identifier in the repo could be used to flag the project state when it is displayed on BCDevExchange, using the [[Project State|project states]] iconography / definitions.
 
-**Future State:** Like resources, projects are created in the context of a specific profile (either against an Individual profile or Organization profile). Unlike Resources, but like Organizations, projects can be owned and shared by multiple users (against a specific profile), with certain profiles having different rights to maintain the project. Like organizations, users can be invited to a project (at the profile level), or can request an invite to the project (at the profile level). Users who are not part of a project can still sign up to follow a project, to receive notifications of updates.  
+**Future State:** Like resources, projects are created in the context of a specific [[profile|profiles]] (either against an Individual profile or Organization profile). Unlike Resources, but like [[Organizations|organizations]], projects can be owned and shared by multiple users (against a specific profile), with certain profiles having different rights to maintain the project. Like organizations, users can be invited to a project (at the profile level), or can request an invite to the project (at the profile level). Users who are not part of a project can still sign up to follow a project, to receive notifications of updates.  
 
 Within the context of a project, users can create posts to share with BCDevExchange community as a whole, or only to users associated with the project, and respond to those posts. Projects may also link to related sites, such as GitHub repos or forums outside of BCDevExchange.  
 
@@ -12,7 +12,7 @@ Projects may be related to one or more BCDevExchange resources, with the same Re
 
 ###Projects as Opportunities 
 
-**Future State:** The Project concept / element is intended to be where Unmet Needs or Contract Opportunities would be defined, either as the project itself, or a new element hanging off of the project element. This idea needs further expansion and exploration. 
+**Future State:** The Project concept / element is intended to be where [[Unmet Needs or Contract Opportunities|opportunities]] would be defined, either as the project itself, or a new element hanging off of the project element. This idea needs further expansion and exploration. 
 
 ###Project Backlogs
 
