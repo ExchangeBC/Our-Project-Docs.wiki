@@ -1,6 +1,6 @@
-##GitHub as Data Source / Storage
+##GitHub as a Data Source
 
-To support the principle of relying on external data, it is proposed that GitHub be used as a source of data storage for BCDevExchange.org. Some proposed ideas are discussed below. 
+To support the principle of relying on external data, it is proposed that GitHub be used as a source of data for BCDevExchange.org. Some proposed ideas are discussed below. 
 
 **Release 1:** To help avoid having to build out a backend or store data on BCDevExchange, it’s proposed that we utilize GitHub as a ‘back end’ / database. This could theoretically be used to store information for any of the elements discussed in this document (Profiles, Organizations, Resources, Interests, or Projects), but would probably be initially used just for Resources and Projects.
  
