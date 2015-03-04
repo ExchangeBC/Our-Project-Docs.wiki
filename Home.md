@@ -4,7 +4,7 @@ Welcome to the docs wiki!
 
 This wiki is intended to provide an overview of the concepts and entities that are being being considered to build the framework for BCDevExchange.org. Most of the content in here is continuing to be defined and refined, and should be considered [[Research State|project states]].
 
-If creating a page, please consider adding a Research State Badge. 
+If creating a page, please consider adding a Research State Badge, by adding the below code (adds Research State Badge with alt text description). 
 
     ![Research](https://img.shields.io/badge/BCDevExchange-Research-red.svg "An idea being explored and shaped. Open for discussion, but may never go anywhere.") 
 
