@@ -4,12 +4,12 @@ This wiki is intended to provide an overview of the concepts and entities that a
 
 [[accounts|accounts]]
 
-[profiles] 
+[[profiles|profiles]]
 
-[organizations]
+[[organizations|organizations]]
 
-[resources]
+[[resources|resources]]
 
-[interests]
+[[interests|interests]]
 
-[projects]
+[[projects|projects]]
