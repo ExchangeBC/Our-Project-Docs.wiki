@@ -4,6 +4,7 @@
 * [[Organizations|organizations]]
 * [[Profiles|profiles]]
     * [[Interests|interests]]
+    * [[LinkedIn as a Data Source|linkedin as a data source]]
 * [[Projects|projects]]
     * [[Project States|project states]]
     * [[Opportunities|opportunities]]
