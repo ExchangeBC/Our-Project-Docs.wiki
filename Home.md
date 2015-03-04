@@ -8,6 +8,14 @@ If creating a page, please consider adding a Research State Badge, by adding the
 
     ![Research](https://img.shields.io/badge/BCDevExchange-Research-red.svg "An idea being explored and shaped. Open for discussion, but may never go anywhere.") 
 
+Discovery Badge code.
+
+    ![Discovery](https://img.shields.io/badge/BCDevExchange-Discovery-yellow.svg "Being designed and built, but in the lab. May change, disappear, or be buggy.") 
+
+Delivery Badge code.
+
+    ![Delivery](https://img.shields.io/badge/BCDevExchange-Delivery-brightgreen.svg "In production, but maybe in Alpha or Beta. Intended to persist and be supported.") 
+
 
 
 
