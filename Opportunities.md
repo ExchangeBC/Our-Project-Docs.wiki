@@ -1,4 +1,4 @@
-![Research](https://img.shields.io/badge/BCDevExchange-Research-red.svg)
+![Research](https://img.shields.io/badge/BCDevExchange-Research-red.svg "An idea being explored and shaped. Open for discussion, but may never go anywhere.") 
 
 **Future State:** One of the objectives of BCDevExchange is to help facilitate connections and collaboration between people or organizations with needs, with people or organizations that might have solutions.
 
