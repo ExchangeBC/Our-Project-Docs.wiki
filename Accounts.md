@@ -1,4 +1,4 @@
-![Research](https://img.shields.io/badge/BCDevExchange-Research-red.svg)
+![Research](https://img.shields.io/badge/BCDevExchange-Research-red.svg "An idea being explored and shaped. Open for discussion, but may never go anywhere.") 
 
 ## Accounts
 BCDevExchange will support the creation and maintenance of user accounts. 
