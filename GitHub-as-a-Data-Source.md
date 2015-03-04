@@ -25,4 +25,4 @@ GitHub has an API available for querying its repos and files. There are some lim
 
 ###Organizations
 
-**Future State:** Organizations maintained in GitHub could be identified through the presence of an associated .md (with naming convention or content) or specific keywords in their description, and used to populate search results from BCDevExchange.org. 
+**Future State:** [[Organizations|organizations]] maintained in GitHub could be identified through the presence of an associated .md (with naming convention or content) or specific keywords in their description, and used to populate search results from BCDevExchange.org. 
