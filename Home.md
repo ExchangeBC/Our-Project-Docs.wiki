@@ -8,4 +8,4 @@ This wiki is intended to provide an overview of the concepts and entities that a
 ![Research State](https://img.shields.io/badge/BCDevExchange-Research-red.svg)
 
 ![GitHub Logo](https://img.shields.io/badge/BCDevExchange-Research-red.svg)
-Format: ![Alt Text](url)
+Format: ![Alt Text](https://img.shields.io/badge/BCDevExchange-Research-red.svg)
