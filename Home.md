@@ -2,14 +2,14 @@ Welcome to the docs wiki!
 
 This wiki is intended to provide an overview of the concepts and entities that are being being considered to build the framework for BCDevExchange.org.
 
-[[accounts|accounts]]
+[[Accounts|accounts]]
 
-[[profiles|profiles]]
+[[Profiles|profiles]]
 
-[[organizations|organizations]]
+[[Organizations|organizations]]
 
-[[resources|resources]]
+[[Resources|resources]]
 
-[[interests|interests]]
+[[Interests|interests]]
 
-[[projects|projects]]
+[[Projects|projects]]
