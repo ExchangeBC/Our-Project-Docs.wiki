@@ -7,11 +7,11 @@ __Badges__
 
 **Release 1:** BCDevExchange content located within GitHub will be labelled with a similar convention as the above Project States, but utilize the following badge system.
 
-![Research](https://img.shields.io/badge/BCDevExchange-Research-red.svg) https://img.shields.io/badge/BCDevExchange-Research-red.svg
+![Research](https://img.shields.io/badge/BCDevExchange-Research-red.svg "An idea being explored and shaped. Open for discussion, but may never go anywhere.") 
 
-![Discovery](https://img.shields.io/badge/BCDevExchange-Discovery-yellow.svg) https://img.shields.io/badge/BCDevExchange-Discovery-yellow.svg
+![Discovery](https://img.shields.io/badge/BCDevExchange-Discovery-yellow.svg "Being designed and built, but in the lab. May change, disappear, or be buggy.") 
 
-![Delivery](https://img.shields.io/badge/BCDevExchange-Delivery-brightgreen.svg) https://img.shields.io/badge/BCDevExchange-Delivery-brightgreen.svg
+![Delivery](https://img.shields.io/badge/BCDevExchange-Delivery-brightgreen.svg "In production, but maybe in Alpha or Beta. Intended to persist and be supported.") 
 
 ##Labels for Documents
 
