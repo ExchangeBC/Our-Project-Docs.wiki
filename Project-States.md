@@ -1,4 +1,4 @@
-##Project States ![Research](https://img.shields.io/badge/BCDevExchange-Research-red.svg)  
+![Research](https://img.shields.io/badge/BCDevExchange-Research-red.svg)  
 
 **Release 1:** Each project has a current state / status, which is intended to give a rough indication of where the project is at, which are currently conceived as Research, Discovery, or Delivery. The project state / status will be prominently displayed in the user interface of the BCDevExchange website. 
 
