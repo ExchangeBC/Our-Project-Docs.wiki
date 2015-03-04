@@ -1,4 +1,4 @@
-## Accounts
+## Accounts ![Research](https://img.shields.io/badge/BCDevExchange-Research-red.svg)
 BCDevExchange will support the creation and maintenance of user accounts. 
 
 **Release 1:** We are exploring the idea of creating BCDevExchange accounts via existing GitHub accounts and LinkedIn accounts for context and authentication. Users will be able to create an initial BCDevExchange account through either of these, and then **(Future Release)** link the other one after the fact (for example, sign up with GitHub, then subsequently tie in the LinkedIn account). Once associated with BCDevExchange, users can then log in using either GitHub or LinkedIn. Subsequent releases may allow the use of additional identity providers and authentication services. Upon the creation of the BCDevExchange account, the user will have a single Profile associated with it (their individual profile).
