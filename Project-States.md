@@ -42,6 +42,8 @@ Release 1: These should be sized to display at 1.5cm high x 2.94cm wide. These c
 __Large Banner__ 
 
 Release 1: These should be sized to display at 2.5cm high x 15.98cm wide. These are intended to be used as page headers, both on the BCDevExchange site and within documents.
+
+![Delivery](https://cloud.githubusercontent.com/assets/10409349/6492400/49938c80-c268-11e4-848e-ef87d1eda90e.png)
   
 ###BCDevExchange as a Project 
 
