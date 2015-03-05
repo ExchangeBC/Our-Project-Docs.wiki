@@ -1,3 +1,4 @@
+![Discovery](https://img.shields.io/badge/BCDevExchange-Discovery-yellow.svg "Being designed and built, but in the lab. May change, disappear, or be buggy.") 
 
 The contents of this page were taken from an architecture document produced in February, 2015.
 
