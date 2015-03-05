@@ -14,9 +14,8 @@ In this document, we hope to describe the developer registration prototype in th
 What do developers need to do within BCDevExchange? The following are high-level reasons for developers to register in near term:
 
 1.	Bi-directional communication
-
-         a.	Provide support
-         b.	Outage information
+    1. Provide support
+    1. Outage information
 2.	Registering Applications for API Key Management
 3.	Authorizing access to GitHub repositories and/or pull requests
 4.	Creating a profile on BCDevExchange to market needs, projects and assets
@@ -38,7 +37,8 @@ https://developer.github.com/guides/basics-of-authentication/
 
 **Architecture**
 Logically, BCDevExchange is a separate organization from the B.C. Government. The B.C. Government is a major but not exclusive member of BCDevExchange. A developer may interact with one or more members of BCDevExchange. Provisioning could be automated, for example, registering with BCDevExchange would automatically provision identity to all members. In this scenario, privacy is not respected.  We favour user centric internet identity patterns.
-Developers should be able to choose which other members they would like to have relationships with.  Participating BCDevExchange members, such as BCDC, will rely on BCDevExchange as authentication gateway and for the BCDevX profile. A BCDevExchange profile in the prototyping phase will be simple, “is member”.  We envision BCDevExchange profile will provide more substantial claims such as a BCDevExchange Certified Developer.  Furthermore, BCDevExchange as an identity provider and authentication gateway, BCDevExchange may be integrated with additional identity providers and authentication services such as BC Services Card. This increases the identity from LOA1 to LOA3 (high assurance identity).  
+
+Developers should be able to choose which other members they would like to have relationships with.  Participating BCDevExchange members, such as BCDC, will rely on BCDevExchange as authentication gateway and for the BCDevExchange profile. A BCDevExchange profile in the prototyping phase will be simple, “is member”.  We envision BCDevExchange profile will provide more substantial claims such as a BCDevExchange Certified Developer.  Furthermore, BCDevExchange as an identity provider and authentication gateway, BCDevExchange may be integrated with additional identity providers and authentication services such as BC Services Card. This increases the identity from LOA1 to LOA3 (high assurance identity).  
 
 The following diagram depicts the information flow as a developer signs up to BCDevExchange. For technical readers, these are implemented using OAuth2.
 
