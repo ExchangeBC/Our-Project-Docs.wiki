@@ -14,4 +14,5 @@
 
 Architecture 
 * [[Architecture Document|architecture overview]]
+* [[Developer Registration|developer registration]]
 * [[Domain Model|domain model]]
