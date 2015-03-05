@@ -32,3 +32,12 @@ Some providers won’t have fancy catalogues and API managers.  All API Manageme
 WHAT TECHNOLOGIES IS THE BC DEVELOPERS’ EXCHANGE CUSTOM WEB APP MADE OF?
 The BC Developers’ Exchange is innovative and its audience are innovators.  There’s no one product that can address the BC Developers’ Exchange needs and agility is highly valued.  A custom web app that leverages many open source components using today’s modern web technologies is a natural choice for the BC Developers’ Exchange.  In the BC Developers’ Exchange journey, if we arrive at place that has a known product/service solution, a migration could take place.  
 
+
+![1](https://cloud.githubusercontent.com/assets/10409349/6496663/35dd725a-c28b-11e4-827f-3e4467d273a3.png)
+![2](https://cloud.githubusercontent.com/assets/10409349/6496664/35ee6268-c28b-11e4-93c0-8e36722ea2cc.png)
+![3](https://cloud.githubusercontent.com/assets/10409349/6496669/35ff650e-c28b-11e4-9dce-1e587ffda648.png)
+![4](https://cloud.githubusercontent.com/assets/10409349/6496668/35fde4cc-c28b-11e4-92e3-ea021dc9a95b.png)
+![5](https://cloud.githubusercontent.com/assets/10409349/6496667/35fdb43e-c28b-11e4-837c-34f8633217b9.png)
+![6](https://cloud.githubusercontent.com/assets/10409349/6496666/35fc5e68-c28b-11e4-9bf0-dd29d7b8a4e2.png)
+![7](https://cloud.githubusercontent.com/assets/10409349/6496665/35fc43c4-c28b-11e4-90a5-6e2ebe8a24e2.png)
+![8](https://cloud.githubusercontent.com/assets/10409349/6496670/35ffd43a-c28b-11e4-91d4-5a8790c69b8a.png)
