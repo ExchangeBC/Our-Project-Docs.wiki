@@ -1,4 +1,4 @@
-###Introduction
+![Discovery](https://img.shields.io/badge/BCDevExchange-Discovery-yellow.svg "Being designed and built, but in the lab. May change, disappear, or be buggy.")
 
 In this document, we hope to describe the developer registration prototype in the following aspects:
 •	Purpose;
