@@ -19,5 +19,3 @@ Delivery Badge code.
     ![Delivery](https://img.shields.io/badge/BCDevExchange-Delivery-brightgreen.svg "In production, but maybe in Alpha or Beta. Intended to persist and be supported.") 
 
 
-
-https://github.com/BCDevExchange/docs/issues/3
