@@ -1,13 +1,13 @@
 ![Discovery](https://img.shields.io/badge/BCDevExchange-Discovery-yellow.svg "Being designed and built, but in the lab. May change, disappear, or be buggy.")
 
 In this document, we hope to describe the developer registration prototype in the following aspects:
-•	Purpose;
-•	Identity framework assessment;
-•	Source of credentials;
-•	Architecture;
-•	Processes;
-•	Integration technical notes;
-•	Target state considerations.
+* Purpose;
+* Identity framework assessment;
+* Source of credentials;
+* Architecture;
+* Processes;
+* Integration technical notes;
+* Target state considerations.
 
 ###Purpose of Developer Registration
 
@@ -42,16 +42,14 @@ Developers should be able to choose which other members they would like to have 
 
 The following diagram depicts the information flow as a developer signs up to BCDevExchange. For technical readers, these are implemented using OAuth2.
 
-
-Image 1
-
+![Image 1.1](https://cloud.githubusercontent.com/assets/10409349/6509588/26b648b2-c315-11e4-8d99-883d293fd641.png)
 
 The following diagram depicts the information flow as a developer signs up to BCDC. BCDC will rely on BCDevExchange as an authentication gateway and simple identity provider. And in turn, BCDevExchange will rely on GitHub for authentication services.  
 
 The API Manager (WS02) cannot readily integrate with social logins. For prototyping purposes ONLY, we will require users create a username and password for the API Manager.  
 
 
-Image 2
+![Image 2](https://cloud.githubusercontent.com/assets/10409349/6509587/26b55f24-c315-11e4-8d78-8ef86b828426.png)
 
 Note: users are usually persistently logged onto GitHub so the credentials would not have to be re-entered.  
 
@@ -109,4 +107,3 @@ The above describes the prototype and not the end goal.  Here are considerations
 5.	A developer certification member management certificate service becomes available.
 6.	GitHub APIs are used to grant GitHub roles for certified developers.
 7.	API Management integrates with ESG. 
-
