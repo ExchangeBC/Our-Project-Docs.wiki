@@ -13,5 +13,5 @@
 * [[State Labels|state labels]]
 
 Architecture 
-* [[Model|model]]
 * [[Architecture Document|architecture overview]]
+* [[Model|model]]
