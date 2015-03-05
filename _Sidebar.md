@@ -14,4 +14,4 @@
 
 Architecture 
 * [[Architecture Document|architecture overview]]
-* [[Model|model]]
+* [[Domain Model|model]]
