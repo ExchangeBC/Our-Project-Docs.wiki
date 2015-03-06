@@ -1,5 +1,5 @@
-# Our Design Principles
-
+# Our Design Principles...
+...were created as a group during Sprint 4 and have proved very useful in guiding the development team towards innovative solutions.
 <ul>
 <li>Rely on external data, functions and services as much as possible</li>
 <li>Perfection is not the goal of the first iteration</li>
