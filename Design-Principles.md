@@ -1,3 +1,5 @@
+![Delivery](https://img.shields.io/badge/BCDevExchange-Delivery-brightgreen.svg "In production, but maybe in Alpha or Beta. Intended to persist and be supported.") 
+
 # Our Design Principles...
 ...were created as a group during Sprint 4 and have proved very useful in guiding the development team towards innovative solutions.
 <ul>
