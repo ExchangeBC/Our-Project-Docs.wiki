@@ -12,7 +12,9 @@ Research Badge code.
 
 Discovery Badge code.
 
-    ![Discovery](https://img.shields.io/badge/BCDevExchange-Discovery-yellow.svg "Being designed and built, but in the lab. May change, disappear, or be buggy.") 
+    <a rel="discovery" href="https://github.com/BCDevExchange/docs/wiki/Project-States"><img alt="Being designed and built, but in the lab. May change, disappear, or be buggy." style="border-width:0" src="https://img.shields.io/badge/BCDevExchange-Discovery-yellow.svg" title="Being designed and built, but in the lab. May change, disappear, or be buggy." /></a>
+
+ 
 
 Delivery Badge code.
 
