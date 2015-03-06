@@ -13,6 +13,7 @@
 * [[State Labels|state labels]]
 
 Architecture 
+* [[Design Principles|design principles]]
 * [[Architecture Document|architecture overview]]
 * [[Developer Registration|developer registration]]
 * [[Domain Model|domain model]]
