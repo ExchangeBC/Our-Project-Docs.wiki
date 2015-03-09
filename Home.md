@@ -1,6 +1,6 @@
 <a rel="research" href="https://github.com/BCDevExchange/docs/wiki/Project-States"><img alt="An idea being explored and shaped. Open for discussion, but may never go anywhere." style="border-width:0" src="https://img.shields.io/badge/BCDevExchange-Research-red.svg" title="An idea being explored and shaped. Open for discussion, but may never go anywhere." /></a>
 
-##Please note, as of **March 9, 2015**, the contents of the wiki have been **moved to the docs/discussion folder**. This is intended to support greater collaboration with the community, as it allows for forking and pull requests on the contained contents. We're not sure what will happen with the existing wiki content. 
+###Please note, as of **March 9, 2015**, the contents of the wiki have been **moved to the docs/discussion folder**. This is intended to support greater collaboration with the community, as it allows for forking and pull requests on the contained contents. We're not sure what will happen with the existing wiki content. 
 
 # Welcome to the BCDevExchange wiki!
 
