@@ -1,1 +1,1 @@
-[a relative link](content_test.md)
+Some words with a [link](https://github.com/BCDevExchange/docs/blob/master/content_test.md)
