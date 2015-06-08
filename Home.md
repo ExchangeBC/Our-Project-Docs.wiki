@@ -2,7 +2,7 @@
 
 ###Please note, as of **March 9, 2015**, the contents of the wiki have been **moved to the docs/discussion folder**. This is intended to support greater collaboration with the community, as it allows for forking and pull requests on the contained contents. We're not sure what will happen with the existing wiki content. 
 
-# Welcome to the BCDevExchange wiki!
+# Welcome to the BCDevExchange wiki! This is older stuff but feel free to enjoy!
 
 This wiki is intended to provide an overview of the concepts and entities that are being being considered to build the framework for BCDevExchange.org. Most of the content in here is continuing to be defined and refined, and should be considered [[Research State|project states]].
 
